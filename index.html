@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>窑变 · 邯郸磁州窑</title>
+<style>
+  :root{--bg:#0c0b0a;--ink:#f2ece2;--dim:#9a9186;--acc:#c4501e;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+       display:flex;flex-direction:column;align-items:center;min-height:100vh;padding:34px 18px 60px}
+  header{max-width:1000px;width:100%;margin-bottom:20px}
+  h1{margin:0 0 8px;font-size:30px;letter-spacing:.14em;font-weight:700}
+  h1 em{font-style:normal;color:var(--acc)}
+  .sub{color:var(--dim);font-size:14px;letter-spacing:.06em}
+  .player{max-width:1000px;width:100%;border:1px solid #241f1c;border-radius:12px;overflow:hidden;
+          background:#000;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+  video{display:block;width:100%;height:auto;background:#000}
+  .meta{max-width:1000px;width:100%;margin-top:26px;display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+  .card{border:1px solid #241f1c;border-radius:10px;padding:14px 16px;background:#121110}
+  .card b{display:block;color:var(--acc);font-size:11px;letter-spacing:.16em;margin-bottom:6px;font-weight:700}
+  .card span{font-size:14px;color:#e3dbd0;line-height:1.6}
+  .note{max-width:1000px;width:100%;margin-top:26px;border-top:1px solid #241f1c;padding-top:20px;
+        color:var(--dim);font-size:13px;line-height:1.85}
+  .note strong{color:#e9e0d4;font-weight:600}
+  a{color:var(--acc)}
+  .shots{max-width:1000px;width:100%;margin-top:24px;display:grid;
+         grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+  .shots img{width:100%;border-radius:8px;border:1px solid #241f1c;display:block}
+</style>
+</head>
+<body>
+<header>
+  <h1>窑<em>变</em></h1>
+  <div class="sub">邯郸 · 磁州窑 · 2026 AIGC 和氏璧奖短视频创作大赛 · 文脉邯郸</div>
+</header>
+
+<div class="player">
+  <video controls preload="metadata" poster="shots/p01.jpg">
+    <source src="yaobian.mp4" type="video/mp4">
+    你的浏览器不支持 HTML5 视频。
+  </video>
+</div>
+
+<div class="meta">
+  <div class="card"><b>时长 / 规格</b><span>3 分 45 秒 · 1280×720 · 16:9 · 25fps</span></div>
+  <div class="card"><b>旁白</b><span>edge-tts 神经语音合成（zh-CN-YunjianNeural）</span></div>
+  <div class="card"><b>画面</b><span>Python + Pillow 逐帧程序化绘制，5643 帧</span></div>
+  <div class="card"><b>字幕</b><span>全片逐句中文字幕，按音频时长自动对齐</span></div>
+</div>
+
+<div class="shots">
+  <img src="shots/p01.jpg" alt="窑口火光">
+  <img src="shots/p02.jpg" alt="白地黑花纹样">
+  <img src="shots/p03.jpg" alt="剔花与珍珠地">
+  <img src="shots/p04.jpg" alt="窑变开片">
+  <img src="shots/p05.jpg" alt="机器复原与窑火真品对比">
+  <img src="shots/p06.jpg" alt="梅瓶与窑裂">
+</div>
+
+<div class="note">
+  <strong>AIGC 使用说明：</strong>本片为纯 AI 生成影像，无实拍素材。全部旁白由 <strong>edge-tts</strong>（微软 Azure 神经语音合成）
+  自动生成；画面由 <strong>Python + Pillow</strong> 程序化绘制（贝塞尔曲线、高斯模糊、噪点、开片裂纹算法逐帧合成）；
+  文案与分镜在 AI 辅助下撰写并经人工核查（磁州窑化妆土工艺、白地黑花、剔花与珍珠地划花、"南有景德，北有彭城"等史实）。
+  <br>
+  <strong>创作方向：</strong>文脉邯郸 —— 磁州窑是中国北方最大的民窑体系，窑址在今邯郸峰峰矿区彭城镇。
+  本片用"窑变不可计算"这一事实，回应 AI 复原古物时最容易丢掉的东西：那一炉火的脾气。
+</div>
+</body>
+</html>
